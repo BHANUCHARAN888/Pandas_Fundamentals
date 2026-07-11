@@ -4,14 +4,14 @@ A structured repository containing my hands-on learning and practice of **Pandas
 
 ## 📌 Topics Covered
 
-* [ ] Introduction to Pandas & Series
-* [ ] DataFrames Creation and Basics
-* [ ] Reading and Writing Files (CSV, Excel, JSON)
-* [ ] Data Inspection and Exploration
-* [ ] Selecting, Filtering and Indexing Data
-* [ ] Data Cleaning and Handling Missing Values
-* [ ] Sorting and Ranking Data
-* [ ] Data Transformation and Feature Engineering
+* [x] Introduction to Pandas & Series
+* [x] DataFrames Creation and Basics
+* [x] Reading and Writing Files (CSV, Excel, JSON)
+* [x] Data Inspection and Exploration
+* [x] Selecting, Filtering and Indexing Data
+* [x] Data Cleaning and Handling Missing Values
+* [x] Sorting and Ranking Data
+* [x] Data Transformation and Feature Engineering
 * [ ] GroupBy Operations and Aggregations
 * [ ] Merging, Joining and Concatenation
 * [ ] Working with Dates and Time Series
